@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Bhavish Raavi</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bhavish Raavi — Member of Technical Staff, Applied AI &amp; Security Engineer.">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        position: relative;
+        background-color: #f2e4d6;
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        letter-spacing: 0.01em;
+        font-weight: 400;
+        color: #111827;
+      }
+
+      .timeline {
+        border-left: 1px solid hsl(0, 0%, 82%);
+        position: relative;
+        list-style: none;
+        padding-left: 35px;
+      }
+
+      .timeline .timeline-item {
+        position: relative;
+      }
+
+      .timeline .timeline-item:after {
+        position: absolute;
+        display: block;
+        top: 6px;
+        background-color: #2E4057;
+        left: -41px;
+        border-radius: 50%;
+        height: 11px;
+        width: 11px;
+        content: "";
+      }
+
+      #profile {
+        padding-top: 20px;
+      }
+
+      #about {
+        padding-top: 12px;
+      }
+
+      .panel-info {
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        border-radius: 10px;
+        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+        margin-bottom: 28px;
+        background-color: #ffffff;
+      }
+
+      .navbar-custom {
+        background-color: #f2e4d6;
+        border: none;
+        margin-bottom: 10px;
+      }
+
+      .navbar-custom .navbar-toggle {
+        border-color: #2E4057;
+      }
+
+      .navbar-custom .navbar-toggle .icon-bar {
+        background-color: #2E4057;
+      }
+
+      .navbar-custom .nav > li > a {
+        padding: 16px 18px;
+        font-weight: 500;
+        color: #111827;
+      }
+
+      .navbar-custom .nav > li.active > a,
+      .navbar-custom .nav > li > a:focus,
+      .navbar-custom .nav > li > a:hover {
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        background-color: transparent;
+        color: #2E4057;
+      }
+
+      .well {
+        background-color: #fff7ef;
+        border-color: #e3d3c2;
+        color: #2b2420;
+        border-radius: 10px;
+      }
+
+      .sidebar-card {
+        margin-left: 15px;
+        margin-right: 10px;
+      }
+
+      .sidebar-card h2 {
+        margin: 8px 0 10px 0;
+        font-weight: 700;
+        color: #2E4057;
+      }
+
+      .sidebar-card h4 {
+        margin: 10px 0;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.4;
+      }
+
+      .sidebar-links a {
+        text-decoration: none;
+        color: #111827;
+      }
+
+      .sidebar-links a:hover {
+        color: #2E4057;
+        text-decoration: underline;
+      }
+
+      .sidebar-links i {
+        width: 22px;
+        color: #2E4057;
+      }
+
+      body, h1, h2, h3, h4, h5, h6, p, a, li {
+        color: #111827;
+      }
+
+      .section-title {
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        margin-bottom: 1.4rem;
+        color: #2E4057;
+      }
+
+      h4 {
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        margin-top: 1.8rem;
+        margin-bottom: 0.4rem;
+      }
+
+      .panel-body > section > h4:first-of-type,
+      .panel-body h4:first-of-type {
+        margin-top: 0.2rem;
+      }
+
+      .project-title {
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        margin-top: 1.4rem;
+        margin-bottom: 0.6rem;
+      }
+
+      .project-title:first-of-type {
+        margin-top: 0.3rem;
+      }
+
+      .project-title a {
+        color: #2E4057;
+      }
+
+      .project-label {
+        font-weight: 600;
+      }
+
+      ul li {
+        font-size: 16px;
+        font-weight: 400;
+        letter-spacing: 0.01em;
+        margin-bottom: 0.45rem;
+      }
+
+      .meta {
+        font-size: 14px;
+        color: #6b7280;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+      }
+
+      .section-spacing {
+        margin-bottom: 34px;
+      }
+
+      .panel-body {
+        padding: 22px 26px;
+      }
+
+      .intro-lead h4 {
+        font-size: 22px;
+        font-weight: 600;
+        color: #2E4057;
+        letter-spacing: -0.01em;
+      }
+
+      .intro-lead p {
+        font-size: 17px;
+        letter-spacing: 0.005em;
+      }
+
+      .project-block {
+        margin-top: 18px;
+        padding-top: 14px;
+        border-top: 1px dashed rgba(0, 0, 0, 0.1);
+      }
+
+      .project-block:first-of-type {
+        margin-top: 8px;
+        padding-top: 0;
+        border-top: none;
+      }
+
+      .project {
+        margin-bottom: 1.6rem;
+      }
+
+      .project-line {
+        margin-bottom: 0.35rem;
+      }
+
+      .update-item {
+        margin-bottom: 0.65rem;
+      }
+
+      .update-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .update-date {
+        color: #6b7280;
+        font-size: 14px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+
+      .role-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .role-subtitle {
+        font-weight: 600;
+        color: #2E4057;
+        margin-bottom: 0.6rem;
+      }
+
+      .education-item {
+        margin-bottom: 20px;
+      }
+
+      .education-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .edu-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .edu-degree {
+        font-weight: 600;
+      }
+
+      .edu-years {
+        color: #6b7280;
+        font-size: 14px;
+        letter-spacing: 0.01em;
+      }
+
+      .skills-title {
+        font-size: 17px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        margin-top: 1.1rem;
+        margin-bottom: 0.3rem;
+        color: #2E4057;
+      }
+
+      .skills-title:first-of-type {
+        margin-top: 0.2rem;
+      }
+
+      .label-tag {
+        display: inline-block;
+        background-color: #2E4057;
+        color: #ffffff;
+        font-size: 12px;
+        font-weight: 500;
+        padding: 3px 8px;
+        border-radius: 4px;
+        margin-right: 6px;
+        text-decoration: none;
+      }
+
+      .label-tag:hover {
+        background-color: #1E293B;
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      .main-content {
+        padding-top: 0;
+        padding-right: 60px;
+        padding-left: 10px;
+      }
+
+      @media (max-width: 991px) {
+        .col-sm-3,
+        .col-sm-9,
+        .main-content {
+          padding-left: 15px !important;
+          padding-right: 15px !important;
+        }
+
+        .sidebar-card {
+          margin-left: 0;
+          margin-right: 0;
+        }
+
+        .panel-body {
+          padding: 18px 18px;
+        }
+
+        #profile {
+          padding-top: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body data-spy="scroll" data-target="#myNavbar" data-offset="60">
+    <nav class="navbar navbar-custom">
+      <div class="container-fluid">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="#"></a>
+        </div>
+        <div class="collapse navbar-collapse" id="myNavbar">
+          <ul class="nav navbar-nav navbar-right">
+            <li class="active"><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Left Sidebar -->
+        <div class="col-sm-3">
+          <div id="profile" style="padding-bottom: 14px;">
+            <img src="avatar.svg" alt="Bhavish Raavi" class="img-responsive img-rounded center-block" style="max-width: 240px;">
+          </div>
+          <div class="well well-lg sidebar-card sidebar-links">
+            <h2>Bhavish Raavi</h2>
+            <h4>Member of Technical Staff · Applied AI &amp; Security</h4>
+            <h4><i class="fas fa-map-marker-alt"></i> Santa Clara, CA</h4>
+            <h4>
+              <a href="mailto:raavibhavish@gmail.com">
+                <i class="fas fa-envelope"></i> raavibhavish@gmail.com
+              </a>
+            </h4>
+            <h4>
+              <a href="https://github.com/Bhavishraavi" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </h4>
+            <h4>
+              <a href="https://www.linkedin.com/in/bhavish-r-112320m/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-linkedin"></i> LinkedIn
+              </a>
+            </h4>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="col-sm-9 main-content">
+          <!-- About -->
+          <div id="about" class="container-fluid">
+            <div class="panel-body intro-lead" style="padding-left: 0; padding-right: 0;">
+              <h4>Software Engineer · Applied AI &amp; Security</h4>
+              <p>
+                I am a Software Engineer focused on building reliable full-stack systems, cloud infrastructure, and applied AI solutions. Currently a <strong>Member of Technical Staff</strong> at <strong>Kai</strong>, I work on an AI-powered cybersecurity platform, evaluating machine learning threat-detection models, testing adversarial edge cases, and building automation pipelines to validate system reliability.
+              </p>
+              <p>
+                Previously, I built scalable cloud applications and CI/CD pipelines at <strong>Kivyo Inc.</strong> and worked on enterprise security monitoring and infrastructure hardening at <strong>Source Control IT Solutions</strong>. I hold an <strong>M.S. in Cybersecurity</strong> from <strong>Eastern Illinois University</strong> and am <strong>AWS Certified Machine Learning – Specialty</strong>.
+              </p>
+            </div>
+          </div>
+
+          <!-- Highlights -->
+          <div id="updates" class="container-fluid section-spacing">
+            <h3 class="section-title"><i class="fa-solid fa-bullhorn"></i> Highlights</h3>
+            <div class="panel panel-info">
+              <div class="panel-body">
+                <div class="update-item">
+                  <span class="update-date">Mar 2026:</span> Joined <strong>Kai</strong> as a <strong>Member of Technical Staff</strong>, working on threat-detection evaluation and improving model accuracy.
+                </div>
+                <div class="update-item">
+                  <span class="update-date">2026:</span> Earned the <strong>AWS Certified Machine Learning – Specialty</strong> certification.
+                </div>
+                <div class="update-item">
+                  <span class="update-date">Dec 2025:</span> Built <a href="https://github.com/Bhavishraavi/Travel-Agent" target="_blank" rel="noopener noreferrer"><strong>Travel-Agent</strong></a>, a voice-enabled AI travel assistant using AWS Bedrock/Claude, Google Gemini, and MCP.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projects -->
+          <div id="projects" class="container-fluid section-spacing">
+            <h3 class="section-title"><i class="fa-solid fa-flask"></i> Projects</h3>
+            <div class="panel panel-info">
+              <div class="panel-body">
+                <h4>Focus Areas</h4>
+                <ul>
+                  <li>Adversarial &amp; robustness evaluation for ML/NLP-based cybersecurity threat-detection models.</li>
+                  <li>Agentic AI orchestration and tool-use architectures (MCP, LangGraph, AWS Bedrock/Claude, Google Gemini).</li>
+                  <li>Retrieval-Augmented Generation (RAG) and vector search pipelines (LangChain, FAISS).</li>
+                </ul>
+
+                <h4>Selected Projects</h4>
+
+                <div class="project-block project">
+                  <h5 class="project-title">
+                    <a href="https://github.com/Bhavishraavi/Travel-Agent" target="_blank" rel="noopener noreferrer">Agentic AI Travel Booking Platform</a>
+                    <span class="meta">(TypeScript / FastAPI / React)</span>
+                  </h5>
+                  <p class="project-line"><span class="project-label">Problem:</span> Multi-step flight and hotel searches require coordinating separate booking APIs across multiple conversational turns.</p>
+                  <p class="project-line"><span class="project-label">Approach:</span> Built a voice-enabled, MCP-architected AI assistant combining FastAPI, React, AWS Bedrock/Claude, Google Gemini, Amadeus API, and Google Places API.</p>
+                  <p class="project-line"><span class="project-label">Outcome:</span> Delivered real-time conversational flight and hotel search with end-to-end booking flows.</p>
+                  <p class="project-line" style="margin-top: 8px;">
+                    <a class="label-tag" href="https://github.com/Bhavishraavi/Travel-Agent" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                  </p>
+                </div>
+
+                <div class="project-block project">
+                  <h5 class="project-title">
+                    <a href="https://github.com/Bhavishraavi/exam-proctoring-ai" target="_blank" rel="noopener noreferrer">ProctorAI — Identity Verification &amp; Exam Proctoring</a>
+                    <span class="meta">(Python / LangGraph / FastAPI / JWT)</span>
+                  </h5>
+                  <p class="project-line"><span class="project-label">Problem:</span> Online assessments require reliable, automated identity verification without sacrificing API security or auditability.</p>
+                  <p class="project-line"><span class="project-label">Approach:</span> Built a verification pipeline using LangGraph, DeepFace (ArcFace), FastAPI, and JWT authentication with enrollment and verification endpoints.</p>
+                  <p class="project-line"><span class="project-label">Outcome:</span> Delivered a modular identity-verification service combining facial embeddings, agentic orchestration, and token-authenticated APIs.</p>
+                  <p class="project-line" style="margin-top: 8px;">
+                    <a class="label-tag" href="https://github.com/Bhavishraavi/exam-proctoring-ai" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                  </p>
+                </div>
+
+                <div class="project-block project">
+                  <h5 class="project-title">
+                    <a href="https://github.com/Bhavishraavi/rag-app" target="_blank" rel="noopener noreferrer">RAG Document Q&amp;A System</a>
+                    <span class="meta">(Python / LangChain / FAISS / Streamlit)</span>
+                  </h5>
+                  <p class="project-line"><span class="project-label">Problem:</span> Extracting grounded answers from large PDFs without model hallucination.</p>
+                  <p class="project-line"><span class="project-label">Approach:</span> Implemented document chunking, HuggingFace embeddings, FAISS vector indexing, LangChain retrieval, and a Streamlit interface.</p>
+                  <p class="project-line"><span class="project-label">Outcome:</span> Enabled fast conversational Q&amp;A grounded directly in uploaded source documents.</p>
+                  <p class="project-line" style="margin-top: 8px;">
+                    <a class="label-tag" href="https://github.com/Bhavishraavi/rag-app" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                  </p>
+                </div>
+
+                <div class="project-block project">
+                  <h5 class="project-title">
+                    <a href="https://github.com/Bhavishraavi/Agentic-AI-Multi-Agent-System" target="_blank" rel="noopener noreferrer">Multi-Agent Reasoning Pipeline</a>
+                    <span class="meta">(Python / LLaMA-3.1 / Streamlit)</span>
+                  </h5>
+                  <p class="project-line"><span class="project-label">Problem:</span> Complex queries benefit from decomposed planning and verification rather than single-pass generation.</p>
+                  <p class="project-line"><span class="project-label">Approach:</span> Built a multi-agent workflow (Planner, Researcher, Answer, and Respond agents) powered by Groq LLaMA-3.1 models and Streamlit.</p>
+                  <p class="project-line"><span class="project-label">Outcome:</span> Structured multi-step query decomposition and synthesis across specialized agent roles.</p>
+                  <p class="project-line" style="margin-top: 8px;">
+                    <a class="label-tag" href="https://github.com/Bhavishraavi/Agentic-AI-Multi-Agent-System" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience -->
+          <div id="experience" class="container-fluid section-spacing">
+            <h3 class="section-title"><i class="fa-solid fa-building"></i> Experience</h3>
+            <div class="panel panel-info">
+              <div class="panel-body">
+                <section>
+                  <div class="role-header">
+                    <h4>Kai</h4>
+                    <span class="meta">Mar 2026 – Present</span>
+                  </div>
+                  <p class="role-subtitle">Member of Technical Staff</p>
+                  <ul>
+                    <li>Design and execute functional, integration, performance, and security test strategies for an AI-powered cybersecurity analytics platform.</li>
+                    <li>Evaluate ML and NLP threat-detection models (accuracy, precision, recall, false-positive rate) using statistical hypothesis testing and adversarial robustness scenarios under data drift.</li>
+                    <li>Build test automation frameworks, CI/CD pipelines, ETL data validation checks, and explainability/bias assessments for autonomous security workflows.</li>
+                  </ul>
+
+                  <div class="role-header">
+                    <h4>Kivyo Inc.</h4>
+                    <span class="meta">Oct 2024 – Mar 2026</span>
+                  </div>
+                  <p class="role-subtitle">Software Engineer</p>
+                  <ul>
+                    <li>Developed scalable cloud applications in Python, Java, and JavaScript with automated unit and integration testing.</li>
+                    <li>Built CI/CD pipelines (Jenkins, Git, Docker) and managed containerized production workloads on Kubernetes across AWS and Azure.</li>
+                  </ul>
+
+                  <div class="role-header">
+                    <h4>Source Control IT Solutions, LLC</h4>
+                    <span class="meta">Apr 2024 – Oct 2024</span>
+                  </div>
+                  <p class="role-subtitle">System Engineer</p>
+                  <ul>
+                    <li>Monitored security telemetry via Splunk (SIEM), ran Nessus vulnerability assessments, and performed packet inspection with Wireshark.</li>
+                    <li>Hardened Linux/Windows infrastructure, configured IAM/RBAC/MFA access controls, and automated operational workflows in Python and Bash.</li>
+                  </ul>
+
+                  <div class="role-header">
+                    <h4>NRG Foods Pvt. Ltd.</h4>
+                    <span class="meta">Jul 2021 – Jun 2022</span>
+                  </div>
+                  <p class="role-subtitle">Web Developer</p>
+                  <ul>
+                    <li>Built responsive web interfaces and integrated REST APIs in an Agile development environment.</li>
+                  </ul>
+                </section>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div id="skills" class="container-fluid section-spacing">
+            <h3 class="section-title"><i class="fa fa-cogs" aria-hidden="true"></i> Skills</h3>
+            <div class="panel panel-info">
+              <div class="panel-body">
+                <p class="skills-title"><strong>AI, Agentic Systems &amp; ML Evaluation</strong></p>
+                <p>LangChain, LangGraph, FAISS, RAG Systems, MCP, AWS Bedrock / Claude, OpenAI APIs, Google Gemini, Adversarial &amp; Robustness Testing, Statistical Model Evaluation, Explainability &amp; Bias Assessment</p>
+
+                <p class="skills-title"><strong>Languages &amp; Frameworks</strong></p>
+                <p>Python, TypeScript, JavaScript, Java, Bash; FastAPI, Node.js, Express.js, React</p>
+
+                <p class="skills-title"><strong>Cloud, DevOps &amp; Data</strong></p>
+                <p>AWS, Microsoft Azure, Docker, Kubernetes, Jenkins, CI/CD, Git, MySQL, MongoDB</p>
+
+                <p class="skills-title"><strong>Security</strong></p>
+                <p>Detection Engineering, Cyber Threat Intelligence (CTI), Vulnerability Management, Splunk (SIEM), Nessus, Wireshark, IAM, RBAC, MFA, System Hardening</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div id="education" class="container-fluid section-spacing">
+            <h3 class="section-title"><i class="fa-solid fa-school"></i> Education</h3>
+            <div class="panel panel-info">
+              <div class="panel-body">
+                <section>
+                  <ul class="timeline">
+                    <li class="timeline-item education-item">
+                      <h4>Eastern Illinois University</h4>
+                      <div class="edu-row">
+                        <span class="edu-degree">Master of Science in Cybersecurity</span>
+                        <span class="edu-years">Aug 2022 – Dec 2023 · Charleston, IL</span>
+                      </div>
+                    </li>
+                    <li class="timeline-item education-item">
+                      <h4>Jawaharlal Nehru Technological University, Hyderabad</h4>
+                      <div class="edu-row">
+                        <span class="edu-degree">Bachelor of Technology — Electrical and Electronics Engineering</span>
+                        <span class="edu-years">2016 – 2020 · Hyderabad, India</span>
+                      </div>
+                    </li>
+                  </ul>
+                </section>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div id="certifications" class="container-fluid section-spacing">
+            <h3 class="section-title"><i class="fa-solid fa-certificate"></i> Certifications</h3>
+            <div class="panel panel-info">
+              <div class="panel-body">
+                <ul style="margin-bottom: 0;">
+                  <li><strong>AWS Certified Machine Learning – Specialty</strong> — Amazon Web Services</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
